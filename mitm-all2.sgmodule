@@ -1,0 +1,3 @@
+skip-server-cert-verify = true
+tcp-connection = true
+hostname = -*.github.com,-*.apple.com, -*.icloud.com, *
